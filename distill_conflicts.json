@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "updatedAtUtc": "2026-11-29T06:16:25.662927+00:00",
+  "conflicts": [
+    {
+      "caseId": "std-92x900-b1-h0-inox-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "Inox",
+        "partTypeName": "8. INOX",
+        "materialKey": "INOX",
+        "thicknessMm": 0
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-panonanchop-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "PanoNanChop",
+        "partTypeName": "7. PANO / NAN CHỚP",
+        "materialKey": "1.0",
+        "thicknessMm": 1
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-phaoroi-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "PhaoRoi",
+        "partTypeName": "6. PHÀO RỜI",
+        "materialKey": "0.8",
+        "thicknessMm": 0.8
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-phaolux-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "PhaoLux",
+        "partTypeName": "5. PHÀO LUX",
+        "materialKey": "1.0",
+        "thicknessMm": 1
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-nep-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "Nep",
+        "partTypeName": "Nẹp (Thép 1.0)",
+        "materialKey": "1.0",
+        "thicknessMm": 1
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-frame-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "Frame",
+        "partTypeName": "Khung (Thép 1.2)",
+        "materialKey": "1.2",
+        "thicknessMm": 1.2
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-dooredgeandcap-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "DoorEdgeAndCap",
+        "partTypeName": "2. DỌC & ĐẦU CÁNH",
+        "materialKey": "1.2",
+        "thicknessMm": 1.2
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    },
+    {
+      "caseId": "std-92x900-b1-h0-doorleaf-4bdd",
+      "vendorHint": "",
+      "sourceFileHint": "",
+      "features": {
+        "widthMm": 92,
+        "lengthMm": 900,
+        "aspectRatio": 9.783,
+        "outerVertexCount": 4,
+        "bendCount": 1,
+        "holeCount": 0,
+        "holeSummary": [],
+        "splineCount": 0,
+        "nearbyTexts": []
+      },
+      "operatorConfirmed": {
+        "category": "DoorLeaf",
+        "partTypeName": "1. TẤM CÁNH",
+        "materialKey": "Theo huỳnh",
+        "thicknessMm": 0
+      },
+      "reasonVi": "Mâu thuẫn phân loại: cùng đặc trưng hình học (W=92, L=900, Bend=1, Hole=0) nhưng bị gán vào các Category khác nhau (['Frame', 'DoorEdgeAndCap', 'PanoNanChop', 'PhaoRoi', 'PhaoLux', 'Nep', 'Inox', 'DoorLeaf'])."
+    }
+  ]
+}
