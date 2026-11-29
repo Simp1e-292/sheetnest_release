@@ -1,0 +1,113 @@
+{
+    "version":  1,
+    "updatedAtUtc":  "2026-11-29T06:16:25.662927+00:00",
+    "rulesMarkdown":  "## 1. Quy ước chung toàn xưởng\n- Các chi tiết cắt laser cửa thép phải tuân thủ phân loại chuẩn 9 nhóm: DoorLeaf, DoorEdgeAndCap, Frame, Nep, PhaoLux, PhaoRoi, PanoNanChop, Inox, Other.\n- Kiểm tra kỹ kích thước hình học, số nếp gấp (bendCount) và số lỗ (holeCount) trước khi gán nhãn để tránh nhầm lẫn giữa nẹp, phào và khung.\n\n## 2. Quy ước theo Nhà cung cấp / Mã lô\n- Nhà cung cấp CG (Cửa gỗ / Cửa thép vân gỗ): Các mã khung, phào lux, nẹp cần đối chiếu kỹ mã bản vẽ và ghi chú kích thước.\n- Các lô tiêu chuẩn (std): Phân biệt rõ biên dạng bằng số nếp gấp và tỷ lệ khung.\n\n## 3. Phân biệt các cặp dễ nhầm\n- Khung vs Dọc/Đầu cánh: Khung thường có biên dạng phức tạp hơn, nhiều nếp gấp (bendCount \u003e= 4), trong khi dọc/đầu cánh có thông số cấu tạo cánh riêng.\n- Nẹp vs Phào rời: Nẹp (Nep) có chiều rộng và bản nhỏ hơn, phào lux / phào rời (PhaoLux, PhaoRoi) có kích thước và biên dạng trang trí đặc thù.\n- Tấm cánh vs Pano/Nan chớp: Tấm cánh có diện tích lớn, pano/nan chớp có quy cách đột lỗ hoặc kích thước định hình.\n- Inox: Các chi tiết inox phải gán đúng mã vật liệu INOX, không nhầm lẫn với thép mạ kẽm thông thường.",
+    "curatedCases":  [
+                         {
+                             "caseId":  "cg-504x3651-b12-h12-phaolux-9167",
+                             "vendorHint":  "CG",
+                             "sourceFileHint":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds",
+                             "features":  {
+                                              "widthMm":  504.43,
+                                              "lengthMm":  3651,
+                                              "aspectRatio":  7.238,
+                                              "outerVertexCount":  178,
+                                              "bendCount":  12,
+                                              "holeCount":  12,
+                                              "holeSummary":  [
+                                                                  "7x12(6)",
+                                                                  "2x13(2)",
+                                                                  "2.3x11.1(2)",
+                                                                  "10x15(2)"
+                                                              ],
+                                              "splineCount":  13,
+                                              "nearbyTexts":  [
+
+                                                              ]
+                                          },
+                             "confirmedCategory":  "PhaoLux",
+                             "confirmedPartTypeName":  "5. PHÀO LUX",
+                             "confirmedMaterialKey":  "1.0",
+                             "confirmedThicknessMm":  1,
+                             "noteVi":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds"
+                         },
+                         {
+                             "caseId":  "cg-113x265-b4-h0-frame-b4ca",
+                             "vendorHint":  "CG",
+                             "sourceFileHint":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds",
+                             "features":  {
+                                              "widthMm":  113.37,
+                                              "lengthMm":  265,
+                                              "aspectRatio":  2.338,
+                                              "outerVertexCount":  26,
+                                              "bendCount":  4,
+                                              "holeCount":  0,
+                                              "holeSummary":  [
+
+                                                              ],
+                                              "splineCount":  0,
+                                              "nearbyTexts":  [
+                                                                  "17817"
+                                                              ]
+                                          },
+                             "confirmedCategory":  "Frame",
+                             "confirmedPartTypeName":  "Khung (Thép 1.2)",
+                             "confirmedMaterialKey":  "1.2",
+                             "confirmedThicknessMm":  1.2,
+                             "noteVi":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds"
+                         },
+                         {
+                             "caseId":  "cg-89x89-b0-h3-phaolux-b4ca",
+                             "vendorHint":  "CG",
+                             "sourceFileHint":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds",
+                             "features":  {
+                                              "widthMm":  89.2,
+                                              "lengthMm":  89.2,
+                                              "aspectRatio":  1,
+                                              "outerVertexCount":  12,
+                                              "bendCount":  0,
+                                              "holeCount":  3,
+                                              "holeSummary":  [
+                                                                  "12x18(2)",
+                                                                  "25x25(1)c"
+                                                              ],
+                                              "splineCount":  2,
+                                              "nearbyTexts":  [
+                                                                  "17817"
+                                                              ]
+                                          },
+                             "confirmedCategory":  "PhaoLux",
+                             "confirmedPartTypeName":  "5. PHÀO LUX",
+                             "confirmedMaterialKey":  "1.0",
+                             "confirmedThicknessMm":  1,
+                             "noteVi":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds"
+                         },
+                         {
+                             "caseId":  "cg-89x89-b0-h3-phaolux-c40e",
+                             "vendorHint":  "CG",
+                             "sourceFileHint":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds",
+                             "features":  {
+                                              "widthMm":  89.2,
+                                              "lengthMm":  89.2,
+                                              "aspectRatio":  1,
+                                              "outerVertexCount":  12,
+                                              "bendCount":  0,
+                                              "holeCount":  3,
+                                              "holeSummary":  [
+                                                                  "12x18(2)",
+                                                                  "25x25(1)c"
+                                                              ],
+                                              "splineCount":  2,
+                                              "nearbyTexts":  [
+                                                                  "17817",
+                                                                  "2pcs"
+                                                              ]
+                                          },
+                             "confirmedCategory":  "PhaoLux",
+                             "confirmedPartTypeName":  "5. PHÀO LUX",
+                             "confirmedMaterialKey":  "1.0",
+                             "confirmedThicknessMm":  1,
+                             "noteVi":  "GC11 CT KHUNG.lxds + TONG_GC11 CT.lxds + TONG_GD45 CG.lxds"
+                         }
+                     ]
+}
