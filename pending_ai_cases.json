@@ -1,7 +1,1 @@
-{
-    "cases":  [
-
-              ],
-    "updatedAtUtc":  "2026-11-29T06:16:34.0096289Z",
-    "version":  1
-}
+{"version":1,"updatedAtUtc":"2026-11-29T06:16:59.341Z","cases":[{"caseId":"om-47x121-b0-h4-inox-a68a","capturedAtUtc":"2026-11-29T06:16:54.2178693Z","machineId":"SN-7969-CEF8-6007","machineName":"HẢI","sourceFileHint":"TONG_GT3 OM.dxf","vendorHint":"OM","doorCode":"17933","features":{"widthMm":47.48,"lengthMm":121,"aspectRatio":2.548,"outerVertexCount":99,"bendCount":0,"holeCount":4,"holeSummary":["6x6(2)c","21.8x36(2)"],"splineCount":0,"nearbyTexts":["17933"]},"offlinePrediction":{"category":"Other","confidence":0.46840000000000004,"hint":"🤖 AI (85%): Khung (Chi tiết khung bao cửa có lỗ bắt vít và khoét ngàm đặc trưng.)"},"aiSuggestion":{"category":"Frame","materialKey":"1.2","thicknessMm":1.2,"confidence":0.85,"reasonVi":"Chi tiết khung bao cửa có lỗ bắt vít và khoét ngàm đặc trưng."},"operatorConfirmed":{"category":"Inox","partTypeName":"8. INOX","materialKey":"INOX","thicknessMm":0}}]}
